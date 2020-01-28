@@ -26,7 +26,7 @@ Show
     SetFontSize 40
 ```
 
-Then it would include one for each `Show` block, so it would have **three** total sections. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current section and starts a new one. That's it!
+Then it would include one for each `Show` block, so it would have **three** total sections. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current section and starts a new one. Sections may include **rules**, which are discussed in the [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) page of this Wiki.
 
 ## For developers
 
