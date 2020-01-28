@@ -2,7 +2,7 @@ Sections are small pieces of your `.filter` file that represent a set of instruc
 
 ```
 Show
-    BaseType "House of Mirrors" "The Demon" "The Doctor" "The Fiend" "Beauty Through Death"
+    BaseType "House of Mirrors" "The Demon" "The Doctor" "The Fiend"
     Class "Divination Card"
     SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
