@@ -1,5 +1,3 @@
-## What are sections?
-
 Sections are small pieces of your `.filter` file that represent a set of instructions on how to display items. For instance if your `.filter` file looks like this:
 
 ```
