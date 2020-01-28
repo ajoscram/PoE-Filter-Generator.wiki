@@ -1,2 +1,0 @@
-***
-###### PoE-Filter-Generator
