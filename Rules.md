@@ -17,7 +17,7 @@ When you type rules into your filter they are bound to a particular section with
 ```
 Show
 #.rule1:some description to this rule .rule2
-    BaseType "House of Mirrors" "The Demon" "The Doctor" "The Fiend" "Beauty Through Death"
+    BaseType "House of Mirrors" "The Demon" "The Doctor"
     Class "Divination Card"
 
 #.rule3:description
