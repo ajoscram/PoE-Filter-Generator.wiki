@@ -1,4 +1,4 @@
-Handlers are the pieces of code responsible for actually changing the lines in your filter. They receive the all the section data from the generator and modify it. Every handler does something different so it's best to look at each one of them separately. Here's the list of the currently supported handlers:
+Handlers are the pieces of code responsible for actually changing the lines in your filter. They receive all the section data from the generator and modify it. Every handler does something different so it's best to look at each one of them separately. Here's the list of the currently supported handlers:
 
 | Handler  | Description |
 | :--- | :--- |
