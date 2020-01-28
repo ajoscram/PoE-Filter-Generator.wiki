@@ -45,6 +45,6 @@ If you'd like to access any data in a section it can be done so via these proper
 * `lines`: A list containing all the lines in the section. **Do not modify this list directly**, use the Section methods instead.
 * `rules`: A list containing all rules extracted from the lines in the section. This gets updated automatically as lines are appended, removed or swapped; so **don't modify it directly** as well.
 
-Errors in sections raise a `SectionError` exception. They have a `line_number` property which is the line number where the error occurred, and a `message` property which include the error message to display on the screen.
+Errors in sections raise a `SectionError` exception. They have a `line_number` property which is the line number where the error occurred, and a `message` property which includes the error message to display on the screen.
 
 If you'd like to see the `Section` and `SectionError` class code,  you can do so right [here](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/classes/section.py).
