@@ -14,7 +14,7 @@ Because maintaining filters for PoE is a pain in the ass. As an [item filter cur
 
 #### Why should you care?
 
-If you value your own item filter and your time there is no downside to using this tool. The point **is** to save time. All you need to do is alter your filter **once** and run a command every time you want changes to take place. Also, [everything is open sourced](https://github.com/ajoscram/PoE-Filter-Generator), so if you'd like to you can modify the code as you see fitting to make this project better. If that's not your cup of tea just head over to the [releases]() page and download the latest version of the tool. Below you'll find instructions on how to install and use it.
+If you value your own item filter and your time there is no downside to using this tool. The point **is** to save time. All you need to do is alter your filter **once** and run a command every time you want changes to take place. Also, [everything is open sourced](https://github.com/ajoscram/PoE-Filter-Generator), so if you'd like to you can modify the code or add new features to make this project better (adding new features is very easy and highly encouraged). If that's not your cup of tea just head over to the [releases]() page and download the latest version of the tool. Below you'll find instructions on how to install and use it.
 
 #### What features does it have?
 
