@@ -26,6 +26,14 @@ Currently there's three major features, but this is bound to change in the near 
 
 ## Installation
 
+There are three ways you can install this tool:
+
+* [Download the tool's executable]() (recommended for noobs)
+* [Download the source code and run it yourself]() (recommended for people who know how to run Python scripts)
+* [Clone it via GitHub]() (recommended for project contributors)
+
 ## Usage
+
+
 
 ## Wiki contents
