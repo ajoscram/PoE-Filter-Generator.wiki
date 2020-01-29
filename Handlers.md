@@ -14,7 +14,7 @@ To tell the generator which handler to use, simply pass the handler's name and a
 .handler option1 option2 optionN
 ```
 
-For more information on how to use the generator please view the [usage section of the home page]().
+For more information on how to use the generator please view the [usage section of the home page](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage).
 
 ## For developers
 
