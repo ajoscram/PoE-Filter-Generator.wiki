@@ -14,4 +14,4 @@ pip install requests
 
 The entry point for the application is the `generate.py` script located in the root directory.
 
-And that's about it, you're set! Good luck!
+And that's about it, you're set! Head back to the Home page and check out [how to use the tool](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage).
