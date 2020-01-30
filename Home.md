@@ -69,4 +69,6 @@ If you want to learn how to add rules to your filter, click [here](https://githu
 
 If you feel completely lost right now I recommend reading each page on the wiki starting from the [Sections](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Sections) page on the wiki's sidebar on the left. Those pages are a lot more thorough than this summary.
 
-Thanks for using or contributing to PoE Filter Generator ❤️!
+If you're a project contributor or code tinkerer those pages are pretty much a mandatory read, as each includes a **For Developers** section with explanations of the inner workings of the tool.
+
+Thanks for using or contributing to PoE Filter Generator ❤️! I hope it saves you a lot of time, which is best spent farming or theorycrafting builds on PoB.
