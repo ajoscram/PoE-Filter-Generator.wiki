@@ -38,6 +38,8 @@ ERROR: An error message
 Use -help or -h for more information.
 ```
 
+Rules are important because they tell **handlers** how to modify your filter. To learn about handlers go to [their wiki page](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers).
+
 ## For developers
 
 Rules are automatically extracted from sections whenever a new line is a added to them, so for the most part you don't need to create new rules or modify existing ones, only consult them. Rules have the following properties:
