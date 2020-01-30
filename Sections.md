@@ -18,7 +18,7 @@ Hide #<- this too
     SetFontSize 40
 
 Show #<- same as the first
-    BaseType "Abandoned Wealth" "The Price of Loyalty" "Wealth and Power"
+    BaseType "Abandoned Wealth" "The Price of Loyalty"
     Class "Divination Card"
     SetTextColor 0 0 0
     SetBackgroundColor 255 255 255
