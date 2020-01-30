@@ -2,7 +2,7 @@
 
 2. Click on `pfg.exe` located under the **assets** section of the release, as shown below highlighted in yellow:
 
-![https://imgur.com/kY1P9Cs.png](https://imgur.com/kY1P9Cs.png)
+![https://imgur.com/5besISk.png](https://imgur.com/5besISk.png)
 
 3. Download the file through your browser and place it wherever you want, you're done! If you want to be able to call it as a command from any directory keep reading the next steps (it's worth it, trust me). If not, just head back to the Home page and check out [how to use the tool](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage).
 
