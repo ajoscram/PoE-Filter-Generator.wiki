@@ -10,7 +10,7 @@ PoE Filter Generator is a command-line tool which allows you to modify or create
 
 #### Why?
 
-Because maintaining filters for PoE is a pain in the ass. As an [item filter curator myself](https://github.com/ajoscram/PoE-Filter/releases/latest) I realized that at the start of every league I spent way too much time doing filter stuff instead of actually playing the game. Slightly altering multiple copies of the same filter for chaos recipe bases or strictness, keeping up with changes to the fluctuating economy later on, and so on. What's worse is that most of the tedious stuff I was doing was very mechanical: copying, pasting and renaming things among a collection of filters. Computers are really good at doing that as it turns out; and oh boy there's so much more they can do.
+Because maintaining filters for PoE is a pain in the ass. As an [item filter curator myself](https://github.com/ajoscram/PoE-Filter/releases/latest) I realized that at the start of every league I spent way too much time doing filter stuff instead of actually playing the game. I'd find myself slightly altering multiple copies of the same filter for chaos recipe bases or strictness, keeping up with changes to the fluctuating economy later on, and so on. What's worse is that most of the tedious stuff I was doing was very mechanical: copying, pasting and renaming things among a collection of filters. Computers are really good at doing that as it turns out; and oh boy there's so much more they can do.
 
 #### Why should you care?
 
