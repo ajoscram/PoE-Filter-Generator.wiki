@@ -1,7 +1,7 @@
 Sections are small pieces of your `.filter` file that represent a set of instructions on how to display items. For instance if your `.filter` file looks like this:
 
 ```
-Show
+Show #<- this marks the start of a section
     BaseType "House of Mirrors" "The Demon" "The Doctor" "The Fiend"
     Class "Divination Card"
     SetTextColor 255 0 0
@@ -9,7 +9,7 @@ Show
     SetBorderColor 0 0 0
     SetFontSize 45
 
-Show
+Hide #<- this too
     BaseType "The Immortal" "Succor of the Sinless"
     Class "Divination Card"
     SetTextColor 255 0 0
@@ -17,7 +17,7 @@ Show
     SetBorderColor 0 0 0
     SetFontSize 40
 
-Show
+Show #<- same as the first
     BaseType "Abandoned Wealth" "The Price of Loyalty" "Wealth and Power"
     Class "Divination Card"
     SetTextColor 0 0 0
@@ -26,7 +26,7 @@ Show
     SetFontSize 40
 ```
 
-Then it would include one for each `Show` block, so it would have **three** total sections. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current section and starts a new one. Sections may include **rules**, which are discussed in the [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) page of this Wiki.
+Then it would have **three** total sections. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current section and starts a new one. Sections may include **rules**, which are discussed in the [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) page of this Wiki.
 
 ## For developers
 
