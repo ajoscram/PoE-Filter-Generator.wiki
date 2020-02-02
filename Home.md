@@ -67,7 +67,7 @@ You can click on their names or on the sidebar to the right of this wiki to lear
 
 If you want to learn how to add rules to your filter, click [here](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) for the full reference on rules.
 
-If you feel completely lost right now I recommend reading each page on the wiki starting from the [Sections](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Sections) page on the wiki's sidebar on the left. Those pages are a lot more thorough than this summary.
+If you feel completely lost right now I recommend reading each page on the wiki starting from the [Sections](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Sections) page on the wiki's sidebar. Those pages are a lot more thorough than this summary.
 
 If you're a project contributor or code tinkerer those pages are pretty much a mandatory read, as each includes a **For Developers** section with explanations of the inner workings of the tool.
 
