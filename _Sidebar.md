@@ -2,7 +2,7 @@
   * [Download the tool's executable](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-tool's-executable)
   * [Clone it via GitHub](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Clone-it-via-GitHub)
   * [Download the source code](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-source-code)
-* [Sections](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Sections)
+* [Blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks)
 * [Rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules)
 * [Handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers)
   * [.chaos](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.chaos)
