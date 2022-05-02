@@ -37,4 +37,4 @@ Blocks have the following properties:
 * `line_number`: Represents the line number of the first line in the section.
 * `lines`: A list containing all the lines in the section. **Do not modify this list directly**, use the Block instance methods instead.
 
-If you'd like to learn more about blocks, take a look at their class code [here](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/classes/section.py).
+If you'd like to learn more about blocks, take a look at their [class code](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/classes/section.py).
