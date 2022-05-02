@@ -8,7 +8,7 @@ Every handler does something different so it's best to look at each one of them 
 
 | Handler  | Description |
 | :--- | :--- |
-| [`.tag`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.tag) | Groups similar blocks via tags which can be hidden or shown. |
+| [`.tag`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.tag) | Groups similar blocks via tags. |
 | [`.strict`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.strict) | Enforces strictness by hiding blocks. |
 | [`.econ`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.econ) | Modifies blocks to reflect real-time economy changes. |
 | [`.import`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.import) | Allows you to import filters, blocks or lines from other filters. |
