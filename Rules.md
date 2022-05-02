@@ -1,4 +1,4 @@
-Rules are the extra bits you need to put into your `.filter` files inside comments to make them work with this generator. They tell the generator how to modify your filter. Their syntax looks like this:
+Rules are the extra bits you need to put into your `.filter` files inside comments to tell the generator how to modify your filter. Their syntax looks like this:
 
 ```
 #.name [description]
