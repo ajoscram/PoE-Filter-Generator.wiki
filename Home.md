@@ -30,6 +30,13 @@ If you have an idea for a possible feature you'd like to see implemented, [let m
 
 When you run your `.filter` file through the Generator, it is broken up into [blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks). Blocks begin on every `Show` or `Hide` line and end right before the next one. You can put [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) on comments, which are used by [handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers). Once a handler matches a rule, it works its magic and modifies your filter.
 
+## Installation
+
+There are three ways you can install this tool:
+* [Download the tool's executable](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-tool's-executable) (recommended for everyone)
+* [Clone it via GitHub](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Clone-it-via-GitHub) (recommended for project contributors)
+* [Download the source code](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-source-code) (recommended for stingy programmers who don't want to share 😢)
+
 ## Usage
 
 If you've installed everything correctly you should now be able to run the tool. Open a terminal and use the following command to run it:
@@ -49,13 +56,6 @@ Where:
 * `output.filter`: The name or path to place the output of this tool. Sometimes that output is a folder with filters in it, and sometimes it is just another filter. Remember to enclose it with quotation marks if you want spaces in it. Also, this argument is optional (hence why it's inside `[]` in the sample command, you don't actually need to type those). If you omit it, then `input.filter` is used as `output.filter`.
 * `.handler`: The name of the handler used to modify the filter. Do not forget the `.` before the handler's name.
 * `options`: Handlers may receive options, which can be provided after the handler's name. `option1`, `option2` and `optionN` are well... optional. It depends on the handler.
-
-## Installation
-
-There are three ways you can install this tool:
-* [Download the tool's executable](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-tool's-executable) (recommended for everyone)
-* [Clone it via GitHub](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Clone-it-via-GitHub) (recommended for project contributors)
-* [Download the source code](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-source-code) (recommended for stingy programmers who don't want to share 😢)
 
 ## Collaboration
 
