@@ -59,6 +59,6 @@ Where:
 
 ## Collaboration
 
-If you're a project contributor or code tinkerer make sure to read every page on this wiki.They are pretty much a mandatory read, as each includes a **For Developers** section with explanations of the inner workings of the tool.
+If you're a project contributor or code tinkerer make sure to read every page on this wiki. Each of them includes a **For Developers** section with explanations of the inner workings of the tool.
 
 Thanks for using or contributing to PoE Filter Generator ❤️! I hope it saves you a lot of time, which is best spent farming or theorycrafting builds on PoB.
