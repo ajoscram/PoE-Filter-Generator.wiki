@@ -35,15 +35,13 @@ When you run your `.filter` file through the Generator, it is broken up into [bl
 If you've installed everything correctly you should now be able to run the tool. Open a terminal and use the following command to run it:
 
 For `pfg.exe`:
-
 ```
-pfg input.filter [output.filter] .handler [option1 option2 optionN]
+> pfg input.filter [output.filter] .handler [option1 option2 optionN]
 ```
 
 For the source code:
-
 ```
-python generate.py input.filter [output.filter] .handler [option1 option2 optionN]
+> python generate.py input.filter [output.filter] .handler [option1 option2 optionN]
 ```
 
 Where:
@@ -55,7 +53,6 @@ Where:
 ## Installation
 
 There are three ways you can install this tool:
-
 * [Download the tool's executable](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-tool's-executable) (recommended for everyone)
 * [Clone it via GitHub](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Clone-it-via-GitHub) (recommended for project contributors)
 * [Download the source code](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-source-code) (recommended for stingy programmers who don't want to share 😢)
