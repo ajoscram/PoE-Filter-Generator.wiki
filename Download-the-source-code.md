@@ -9,7 +9,7 @@
 4. Download [`requests`](https://requests.readthedocs.io/en/master/), a library used to make HTTP requests to [poe.ninja](https://poe.ninja)'s API. It's available for download via Python's `pip`:
 
 ```
-pip install requests
+> pip install requests
 ```
 
 We're all set up here, you're done! Head back to the Home page and check out [how to use the tool](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage).
