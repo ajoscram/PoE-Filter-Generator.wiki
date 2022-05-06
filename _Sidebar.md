@@ -5,7 +5,7 @@
 * [Blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks)
 * [Rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules)
 * [Handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers)
+  * [.strict](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.strict)  
   * [.tag](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.tag)
-  * [.strict](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.strict)
   * [.econ](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.econ)
   * [.import](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.import)
