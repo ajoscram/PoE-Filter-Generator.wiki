@@ -26,7 +26,14 @@ Show#.rule4
 
 `rule1`, `rule2` and `rule3` are bound to the first block, whereas `rule4`, `rule5` and `rule6` are bound to the second section.
 
-If you make any mistakes then the generator will let you know. Errors returned by the generator look like this in your command line:
+**Beware!** The generator will ignore rules on comments that don't start with `#.`:
+
+```
+Show # this comment invalidates this rule -> #.ignored_rule
+    ...
+```
+
+Finally, if you make any mistakes then the generator will let you know. Errors returned by the generator look like this in your command line:
 
 ```
 ERROR: An error message
