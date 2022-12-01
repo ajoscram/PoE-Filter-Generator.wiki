@@ -43,12 +43,12 @@ If you've installed everything correctly you should now be able to run the tool.
 
 For `pfg.exe`:
 ```
-> pfg input.filter [output.filter] .handler [option1 option2 optionN]
+> pfg input.filter [output.filter] .handler [option1 option2 optionN] [.handler2 .handlerN]
 ```
 
 For the source code:
 ```
-> python generate.py input.filter [output.filter] .handler [option1 option2 optionN]
+> python main.py input.filter [output.filter] .handler [option1 option2 optionN] [.handler2 .handlerN]
 ```
 
 Where:
