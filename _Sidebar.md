@@ -9,3 +9,6 @@
   * [.tag](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.tag)
   * [.econ](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.econ)
   * [.import](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.import)
+  * [.combine](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.combine)
+  * [.index](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.index)
+  * [.format](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.format)
