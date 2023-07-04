@@ -7,7 +7,7 @@ Run the following command to clone the repository:
 
 In case you're new to Git and GitHub I'd like to refer you to an excellent video series by Dan Shiffman called [Git and GitHub for poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV). It will teach you pretty much everything you need to download the repository and start submitting code for addition.
 
-This tool is built in [Python](https://www.python.org/downloads/) which is mandatory for development. Before executing any code, you must install all dependencies used by the tool. This will be explained in the section below. The entry point for the application is the `main.py` script located in the `src` directory.
+This tool is built in [Python](https://www.python.org/downloads/) which is mandatory for development. Before executing any code, you must install all dependencies used by the tool. This will be explained in the section below.
 
 ## Scripts
 
