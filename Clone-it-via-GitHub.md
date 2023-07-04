@@ -1,5 +1,5 @@
 ## Setup
-If you're here you probably don't need too much of a walkthrough, so here's the clone command:
+Run the following command to clone the repository:
 
 ```
 > git clone https://github.com/ajoscram/PoE-Filter-Generator.git
