@@ -18,11 +18,10 @@ Keeping your item filter clean and maintainable is hard work, specially if you w
 
 #### What features does it have?
 
-* Tag based sub-filtering
-* Simple enforcement of strictness
+* Strictness enforcement
 * Real-time economy updating
-* Filter modularization via imports
-* More to come in the future...
+* Filter modularization
+* And many more...
 
 If you have an idea for a possible feature you'd like to see implemented, [let me know via an issue!](https://github.com/ajoscram/PoE-Filter-Generator/issues)
 
