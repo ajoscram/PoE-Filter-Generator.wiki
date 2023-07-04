@@ -31,7 +31,7 @@ When you run your `.filter` file through the Generator, it is broken up into [bl
 
 ## Installation
 
-There are three ways you can install this tool:
+There are two ways you can install this tool:
 * [Download the tool's executable](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-tool's-executable) (recommended for users)
 * [Clone it via GitHub](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Clone-it-via-GitHub) (recommended for project contributors)
 
