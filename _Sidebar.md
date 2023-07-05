@@ -11,3 +11,5 @@
   * [.combine](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.combine)
   * [.index](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.index)
   * [.format](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.format)
+  * [.if](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.if)
+  * [.alias](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.alias)
