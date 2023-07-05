@@ -38,7 +38,7 @@ Finally, if you make any mistakes then the generator will let you know. Errors r
 ```
 ERROR: An error message
 
-        On line: line number where the error happened in your filter
+        On line: line number with the erroneous rule
         On file: the path to the filter file where the error happened
 
 Use -help or -h for more information.
