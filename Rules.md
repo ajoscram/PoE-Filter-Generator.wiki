@@ -1,4 +1,4 @@
-Rules are the extra bits you need to put into your `.filter` files inside comments to tell the generator how to modify your filter. Their syntax looks like this:
+Rules are the extra bits you need to put into your filter files inside comments to tell the generator how to modify your filter. Their syntax looks like this:
 
 ```
 #.name [description]
@@ -24,7 +24,7 @@ Show#.rule4
     Class "Divination Card" #.rule5.rule6
 ```
 
-`rule1`, `rule2` and `rule3` are bound to the first block, whereas `rule4`, `rule5` and `rule6` are bound to the second section.
+`rule1`, `rule2` and `rule3` are bound to the first block, whereas `rule4`, `rule5` and `rule6` are bound to the second block.
 
 **Beware!** The generator will ignore rules on comments that don't start with `#.`:
 
@@ -52,4 +52,4 @@ Rules are automatically extracted from lines whenever a new `Line` object is cre
 * `name`: The name of the rule.
 * `description`: The description of the rule.
 
-If you'd like to learn more about rules, you can consult their [class code](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/classes/rule.py).
+If you'd like to learn more about rules, you can consult their [class code](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/src/core/rule.py).
