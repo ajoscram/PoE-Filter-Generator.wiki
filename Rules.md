@@ -46,7 +46,7 @@ Use -help or -h for more information.
 
 ## For developers
 
-Rules are automatically extracted from lines whenever a new `Line` object is created, which is done for you by the generator. This means you don't need to create new rules or modify existing ones, only consult them. Rules have the following properties:
+Rules are automatically extracted from lines whenever a new `Line` object is created, which is done for you by the Generator. This means you don't need to create new rules or modify existing ones, only consult them. Rules have the following properties:
 
 * `line_number`: The line number where the rule was encountered in the filter.
 * `name`: The name of the rule.
