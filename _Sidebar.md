@@ -8,7 +8,7 @@
   * [.tag](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.tag)
   * [.econ](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.econ)
   * [.import](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.import)
-  * [.combine](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.combine)
+  * [.choose](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.choose)
   * [.index](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.index)
   * [.format](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.format)
   * [.if](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.if)
