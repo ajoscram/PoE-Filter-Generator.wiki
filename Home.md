@@ -34,7 +34,7 @@ Where:
 * `options`: Handlers may receive options, which can be provided after the handler's name. `option1`, `option2` and `optionN` are well... optional. It depends on the handler.
 
 
-For more information and a more thorough explanation of this tool's usage, head over to the [the Usage page](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage).
+For a more thorough explanation of this tool's usage, head over to the [the Usage page](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage).
 
 ## Collaboration
 
