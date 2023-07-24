@@ -1,5 +1,3 @@
-Open a terminal and use the following command to run it:
-
 For `pfg.exe`:
 ```
 > pfg input.filter [output.filter] .handler [option1 option2 optionN] [.handler2 .handlerN]
