@@ -2,7 +2,7 @@
 Run the following command to clone the repository:
 
 ```
-> git clone https://github.com/ajoscram/PoE-Filter-Generator.git
+git clone https://github.com/ajoscram/PoE-Filter-Generator.git
 ```
 
 In case you're new to Git and GitHub I'd like to refer you to an excellent video series by Dan Shiffman called [Git and GitHub for poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV). It will teach you pretty much everything you need to download the repository and start submitting code for addition.
