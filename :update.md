@@ -1,1 +1,1 @@
-Under construction!
+The `:update` command downloads and executes an updater for the [latest PFG release](https://github.com/ajoscram/PoE-Filter-Generator/releases/latest). Upon completion of the updater's execution, the latest version of PFG should be installed and the patch notes displayed on the command line.
