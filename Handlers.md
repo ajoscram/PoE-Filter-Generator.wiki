@@ -16,8 +16,8 @@ Every handler does something different so it's best to look at each one of them 
 
 Implementing a handler is the intended way to modify the behavior of this generator. Ultimately, all the generator really does is split a `.filter` into blocks and pass them to a handler. It is the handler's job to change the contents of the blocks. There is only one function which a handler **must** include:
 
-```
-handle(filter: Filter, block: Block, options: list[str]): list[str]
+```py
+handle(filter: Filter, block: Block, options: list[str]) -> list[str]
 ```
 
 Where:
