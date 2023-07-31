@@ -1,6 +1,5 @@
 * [PoE Filter Generator](https://github.com/ajoscram/PoE-Filter-Generator/wiki)
-  * [Download the tool's executable](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-tool's-executable)
-  * [Clone it via GitHub](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Clone-it-via-GitHub)
+  * [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation)
   * [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage)
 * [Blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks)
 * [Rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules)
