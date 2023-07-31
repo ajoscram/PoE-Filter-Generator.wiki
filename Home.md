@@ -13,7 +13,7 @@ PoE Filter Generator is a command-line tool which allows you to modify or create
 
 ## Installation & Usage
 
-For information on how to obtain and use this tool, visit the [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation) and [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage) short articles respectively.
+For information on how to obtain and use this tool, visit the [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation) and [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage) articles respectively.
 
 ## Collaboration
 
