@@ -1,4 +1,4 @@
-Commands represent the different actions that can be performed by PFG. To invoke a command, use it's name prepended by a colon (`:`):
+Commands represent the different actions that can be performed by this tool. To invoke a command, use it's name prepended by a colon (`:`):
 
 ```
 > pfg :command
@@ -15,8 +15,8 @@ execute(curr_dir: str, args: list[str]) -> None
 ```
 
 Where:
-* `curr_dir` is the current directory PFG or the main script is executing from. Notice this is different from the invocation directory.
+* `curr_dir` is the current directory the executable or the main script is executing from. Notice this is different from the invocation directory.
 * `args` are the arguments passed in by the user through the command line.
 * Commands return nothing, as they simply represent an action to execute.
 
-Commands are stored within the [`src/commands` directory](https://github.com/ajoscram/PoE-Filter-Generator/tree/master/src/commands). **Any new commands should be added to this directory**. Additionally, the `__init__.py` file within it contains a Python dictionary called `COMMANDS` with the list of commands available for usage, indexed by name. Commands must be registered to that dictionary for PFG to find them. If you still have any questions regarding adding new commands, take a look at any other one inside the handlers directory for examples!
+Commands are stored within the [`src/commands` directory](https://github.com/ajoscram/PoE-Filter-Generator/tree/master/src/commands). **Any new commands should be added to this directory**. Additionally, the `__init__.py` file within it contains a Python dictionary called `COMMANDS` with the list of commands available for usage, indexed by name. Commands must be registered to that dictionary so they can be found. If you still have any questions regarding adding new commands, take a look at any other one inside the handlers directory for examples!
