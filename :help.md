@@ -4,4 +4,4 @@ The `:help` command receives a search term and displays information about it in 
 > pfg :help :generate
 ```
 
-After invocation, the contents of the `:generate` wiki article will be displayed on the screen.
+After invocation, the contents of the `:generate` wiki article will be displayed on the screen. Passing no arguments to `:help` displays the contents of the [Usage article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage) instead.
