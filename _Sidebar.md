@@ -1,8 +1,6 @@
 * [PoE Filter Generator](https://github.com/ajoscram/PoE-Filter-Generator/wiki)
   * [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation)
   * [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage)
-    - hola
-    - mundo
 * [Blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks)
 * [Rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules)
 * [Commands](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Commands)
