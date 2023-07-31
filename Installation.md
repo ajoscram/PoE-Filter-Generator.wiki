@@ -6,7 +6,7 @@
 
 3. Download the file through your browser and place it wherever you want, you're done! If you want to be able to call it as a command from any directory, visit the [`:path` command article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:path) for more information (it's worth it, trust me).
 
-We're all set up here, head back to the Home page and check out [how to use the tool](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage).
+We're all set up here, head head over to the [Usage article](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage) to learn how to use the tool.
 
 ## For developers
 
@@ -32,4 +32,4 @@ This project contains some scripts located in the `scripts` directory that shoul
 
 * **`build.sh`**: Executes `pyinstaller` to create an executable from the source code. Once it's done, you'll find `pfg.exe` in the `build` directory.
 
-And that's about it, you're set! Head back to the Home page and check out [how to use the tool](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage).
+And that's about it! You're set for development. Head over to the [Usage article](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage) to learn how to use the tool.
