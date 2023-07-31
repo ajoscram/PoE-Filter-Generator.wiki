@@ -1,4 +1,4 @@
-The `:generate` command allows you to transform filter files via the usage of [handlers](https://github.com/ajoscram/PoE-Filter-Generator/Handlers). The output is another filter file with it's contents transformed, depending on the handlers passed in. An invocation of it looks like this:
+The `:generate` command allows you to transform filter files via the usage of [handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers). The output is another filter file with it's contents transformed, depending on the handlers passed in. An invocation of it looks like this:
 
 ```
 > pfg :generate input.filter [output.filter] .handler [option1 option2 optionN] [.handler2 .handlerN]
