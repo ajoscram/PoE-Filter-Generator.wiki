@@ -1,4 +1,4 @@
-* [PoE Filter Generator](https://github.com/ajoscram/PoE-Filter-Generator/wiki)
+* [Home](https://github.com/ajoscram/PoE-Filter-Generator/wiki)
   * [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation)
   * [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage)
 * [Blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks)
