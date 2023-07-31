@@ -4,7 +4,7 @@
 
 ![https://imgur.com/5besISk.png](https://imgur.com/5besISk.png)
 
-3. Download the file through your browser and place it wherever you want, you're done! If you want to be able to invoke it from any directory, visit the [`:path` command article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:path) for more information (it's worth it, trust me).
+3. Download the file through your browser and place it wherever you want, you're done! If you want to be able to invoke PFG from any directory, you must execute the `:path` command. Visit the [`:path` command article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:path) for more information (it's worth it, trust me).
 
 We're all set up here, head head over to the [Usage article](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage) to learn how to use the tool.
 
