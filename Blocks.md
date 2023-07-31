@@ -26,7 +26,7 @@ Show #<- this is also a block
     SetFontSize 40
 ```
 
-Then it would have **three** total blocks. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current block and starts a new one. Lines within a block may include **rules**, which are discussed in the [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) page of this Wiki.
+Then it would have **three** total blocks. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current block and starts a new one. Lines within a block may include **rules**, which are discussed in the [rules article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules).
 
 ## For developers
 
