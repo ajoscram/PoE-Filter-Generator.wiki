@@ -4,7 +4,7 @@ Commands represent the different actions that can be performed by this tool. To 
 > pfg :command
 ```
 
-All commands do something different, so it's best to take a look at them separately. You can find them listed in the Wiki's sidebar on the right. If you don't specify a command when using the generator, the [`:generate` command](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:generate) is used implicitly.
+All commands do something different, so it's best to take a look at them separately. You can find them listed in the Wiki's sidebar on the right. If you don't specify a command when using the generator, the [`:generate`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:generate) command is used implicitly.
 
 ## For developers
 
