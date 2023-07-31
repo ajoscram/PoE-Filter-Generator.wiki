@@ -16,4 +16,4 @@ To invoke it, simply run:
 > C:/long/path/to/pfg :path
 ```
 
-This command only needs to be executed a single time once you've selected an appropriate directory for PFG. Executing it more than once does not modify PATH multiple times.
+This command only needs to be executed a single time once you've selected an appropriate directory for PFG. Executing it more than once **does not** modify PATH multiple times.
