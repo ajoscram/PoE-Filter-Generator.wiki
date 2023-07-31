@@ -10,6 +10,24 @@ Where:
 * `.handler`: The name of the handler used to modify the filter. Do not forget the `.` before the handler's name.
 * `options`: Handlers may receive options, which can be provided after the handler's name. `option1`, `option2` and `optionN` are well... optional. It depends on the handler.
 
+## Chaining handlers
+
+It is possible to execute multiple handlers in a single execution, which is known as a **handler chain**. This is strongly advised if you're always executing the same handlers in the same order. For instance, performing these commands:
+
+```
+> pfg :generate input.filter .handler1 option
+> pfg :generate input.filter .handler2
+> pfg :generate input.filter .handler3
+```
+
+Will perform the same transformations as executing a single command with all of them **chained**:
+
+```
+> pfg :generate input.filter .handler1 option .handler2 .handler3
+```
+
+Even though the outcome is the same, chaining is a lot more performant than invoking `:generate` once per handler.
+
 ## Implicit execution
 
 Invoking this command directly is not required, because it is implied when no other command is explicitly used. In other words, writing this:
@@ -23,21 +41,3 @@ Is equivalent to this:
 ```
 > pfg input.filter...
 ```
-
-## Chaining handlers
-
-It is possible to execute multiple handlers in a single execution, which is known as a **handler chain**. This is strongly advised if you're always executing the same handlers in the same order. For instance, performing these commands:
-
-```
-> pfg :generate input.filter .handler1
-> pfg :generate input.filter .handler2
-> pfg :generate input.filter .handler3
-```
-
-Will perform the same transformations as executing a single command with all of them **chained**:
-
-```
-> pfg :generate input.filter .handler1 .handler2 .handler3
-```
-
-Even though the outcome is the same, chaining is a lot more performant than invoking `:generate` once per handler.
