@@ -11,30 +11,9 @@ PoE Filter Generator is a command-line tool which allows you to modify or create
 * Filter modularization
 * And many more...
 
-If you have an idea for a possible feature you'd like to see implemented, [let me know via an issue!](https://github.com/ajoscram/PoE-Filter-Generator/issues)
+## Installation & Usage
 
-## Installation
-
-There are two ways you can install this tool:
-* [Download the tool's executable](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Download-the-tool's-executable) (recommended for users)
-* [Clone it via GitHub](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Clone-it-via-GitHub) (recommended for project contributors)
-
-## Usage
-
-If you've installed everything correctly you should now be able to run the tool. A common invocation of PFG looks like this:
-
-```
-> pfg input.filter [output.filter] .handler [option1 option2 optionN] [.handler2 .handlerN]
-```
-
-Where:
-* `input.filter`: The `.filter` file used as an input for the tool. If your filter has spaces in it's name or path enclose it with `""` (quotation marks). For example: `"input filter with spaces.filter"`.
-* `output.filter`: The name or path to place the output of this tool. Remember to enclose it with quotation marks if you want spaces in it. Omitting this argument places the output on `input.filter`.
-* `.handler`: The name of the handler used to modify the filter. Do not forget the `.` before the handler's name.
-* `options`: Handlers may receive options, which can be provided after the handler's name. `option1`, `option2` and `optionN` are well... optional. It depends on the handler.
-
-
-For a more thorough explanation of this tool's usage, head over to the [the Usage page](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage).
+For information on how to obtain and use this tool, visit the [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation) and [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage) short articles respectively.
 
 ## Collaboration
 
@@ -46,13 +25,17 @@ If you're a project contributor or code tinkerer make sure to read every page on
 
 Because maintaining filters for PoE is a pain in the ass. As an [item filter curator myself](https://github.com/ajoscram/PoE-Filter/releases/latest) I realized that at the start of every league I spent way too much time doing filter stuff instead of actually playing the game. I'd find myself slightly altering multiple copies of the same filter for chaos recipe bases or strictness, keeping up with changes to the fluctuating economy later on, and so on. What's worse is that most of the tedious stuff I was doing was very mechanical: copying, pasting and renaming things. Computers are really good at doing that as it turns out.
 
-#### Why should you care?
+#### Why should I care?
 
 Keeping your item filter clean and maintainable is hard work, specially if you want something more sophisticated than a single, static filter. **It takes up a LOT of time.** This tool allows you to alter your filter **once** and run a command every time you want changes to take place. Also, [everything is open sourced](https://github.com/ajoscram/PoE-Filter-Generator), so if you'd like to you can modify the code or add new features (which is very easy and highly encouraged). If that's not your cup of tea you can just download the latest version of the tool. Below you'll find instructions on how to install and use it.
 
 #### How does it work?
 
 When you run your `.filter` file through the Generator, it is broken up into [blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks). Blocks begin on every `Show` or `Hide` line and end right before the next one. You can put [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) on comments, which are used by [handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers). Once a handler matches a rule, it works its magic and modifies your filter.
+
+#### I have a cool idea for this tool, how can I let you know?
+
+If you have an idea for a possible feature you'd like to see implemented, [let me know via an issue!](https://github.com/ajoscram/PoE-Filter-Generator/issues)
 
 ---
 
