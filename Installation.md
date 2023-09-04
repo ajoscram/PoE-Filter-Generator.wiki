@@ -8,7 +8,7 @@
 
 4. If you want to be able to invoke PFG from any directory, you must execute the `:path` command. Visit the [`:path` command article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:path) for more information (it's worth it, trust me).
 
-We're all set up here, head over to the [Usage article](https://github.com/ajoscram/PoE-Filter-Generator/wiki#usage) to learn how to use the tool.
+We're all set up here, head over to the [Usage article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage) to learn how to use the tool.
 
 ## For developers
 
