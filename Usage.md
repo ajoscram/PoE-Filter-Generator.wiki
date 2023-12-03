@@ -4,3 +4,15 @@ Before using PFG, there are some concepts you should be familiar with. Feel free
 * [Path of Exile filters](https://www.pathofexile.com/item-filter/about)
 * [Filter blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks)
 * [PFG rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules)
+
+## Generating filters
+
+The [`:generate` command](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:generate) performs the filter generation this tool was built for. Out of [all the commands available](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Commands), this one is the most important. Please refer to its article linked previously for more information on how to use it, or run this on the command line after downloading:
+
+```
+> pfg :help :generate
+```
+
+## Need help?
+
+If you're reading this on the Wiki, use the sidebar on the right to find articles on PFG concepts. If you've just run the [`:help` command](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:help) directly from PFG, the list of terms available for lookup with it should be listed below.
