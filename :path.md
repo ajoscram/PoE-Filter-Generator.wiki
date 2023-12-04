@@ -17,3 +17,11 @@ To invoke it, simply run:
 ```
 
 This command only needs to be executed a single time once you've selected an appropriate directory for PFG. Executing it more than once **does not** modify PATH multiple times.
+
+## Undoing the command
+
+To remove the directory that currently contains PFG from the PATH environment variable, invoke `:path` with the `remove` argument:
+
+```
+> pfg :path remove
+```
