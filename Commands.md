@@ -11,11 +11,10 @@ All commands do something different, so it's best to take a look at them separat
 Commands represent any arbitrary functionality which can be performed by a user. If you're simply interested in adding filter generation functionality take a look at [handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers) instead, which are used by the [`:generate`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:generate) command. A command is a function with the following signature:
 
 ```py
-execute(curr_dir: str, args: list[str]) -> None
+execute(args: list[str]) -> None
 ```
 
 Where:
-* `curr_dir` is the current directory the executable or the main script is executing from. Notice this is different from the invocation directory.
 * `args` are the arguments passed in by the user through the command line.
 * Commands return nothing, as they simply represent an action to execute.
 
