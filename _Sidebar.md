@@ -9,6 +9,7 @@
   * [:path](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:path)
   * [:help](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:help)
   * [:clean](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:clean)
+  * [:watch](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:watch)
 * [Handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers)
   * [.strict](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.strict)  
   * [.tag](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.tag)
