@@ -28,7 +28,7 @@ This project contains some scripts located in the `scripts` directory that shoul
 
 * **`install.sh`**: Downloads all project dependencies using `pip`. Make sure to run this script right after cloning the repository because these dependencies are mandatory.
 
-* **`test.sh`**: Executes `pytest` with the project's tests. Passing `rep` as an argument to this script will create an HTML test coverage report which can be found on the `htmlcov` directory.
+* **`test.sh`**: Executes `pytest` with the project's tests. Passing `report` as an argument to this script will create an HTML test coverage report which can be found on the `htmlcov` directory.
 
 * **`dev.sh`**: Runs the `test.sh` script whenever you save a `.py` file. This requires [Node.js](https://nodejs.org/en) and the [`nodemon package`](https://nodemon.io/) installed on your machine. Passing `report` to this script also opens a tab on your browser with the HTML coverage report.
 
