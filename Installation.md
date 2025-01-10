@@ -30,7 +30,7 @@ This project contains some scripts located in the `scripts` directory that shoul
 
 * **`test.sh`**: Executes `pytest` with the project's tests. Passing `report` as an argument to this script will create an HTML test coverage report which can be found on the `htmlcov` directory.
 
-* **`dev.sh`**: Runs the `test.sh` script whenever you save a `.py` file. This requires [Node.js](https://nodejs.org/en) and the [`nodemon package`](https://nodemon.io/) installed on your machine. Passing `report` to this script also opens a tab on your browser with the HTML coverage report.
+* **`dev.sh`**: Runs the `test.sh` script whenever you save a `.py` file. Passing `report` to this script also opens a tab on your browser with the HTML coverage report.
 
 * **`build.sh`**: Executes `pyinstaller` to create an executable from the source code. Once it's done, you'll find `pfg.exe` in the `build` directory.
 
