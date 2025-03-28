@@ -28,6 +28,8 @@ Where:
 
 Handlers are stored within the [`src/handlers` directory](https://github.com/ajoscram/PoE-Filter-Generator/tree/master/src/handlers). **Any new handlers should be added there**.
 
-The `__init__.py` file within this directory contains a Python dictionary called `HANDLERS` with the list of handlers available for usage, indexed by name. Handlers must be registered to that dictionary for the Generator to find them. `__init__.py` also contains a dictionary for context initializers called `CONTEXT_INITIALIZERS` which declares an object initializer on a per-handler basis. If your handler implements a `Context` subclass it should be listed there. If not, then the base `Context` is sufficient.
+The `__init__.py` file within this directory contains these dictionaries:
+* `HANDLERS`: the list of handlers available for usage, indexed by name. Handlers must be registered to that dictionary for the Generator to find them.
+* `CONTEXT_INITIALIZERS`: the list of context initializers on a per-handler basis. If your handler implements a `Context` subclass it should be listed there. If not, then the base `Context` is sufficient.
 
 If you still have any questions regarding adding new handlers, take a look at any other one inside the handlers directory for examples!
