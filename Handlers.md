@@ -26,9 +26,8 @@ Where:
 * `context` is a [`Context`](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/src/handlers/context.py) object. It includes the filter object with all blocks contained and the options passed by the user through the command line. Some handlers may override this behavior by overriding `Context` with new functionality.
 * The return type is a list of strings, which are the raw lines modified by the handler. These get appended to the output filter once you return them.
 
-Handlers are stored within the [`src/handlers` directory](https://github.com/ajoscram/PoE-Filter-Generator/tree/master/src/handlers). **Any new handlers should be added there**.
+Handlers are stored within the [`src/handlers` directory](https://github.com/ajoscram/PoE-Filter-Generator/tree/master/src/handlers). **Any new handlers should be added there**. The [`__init__.py`](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/src/handlers/__init__.py) file within this directory contains these dictionaries:
 
-The `__init__.py` file within this directory contains these dictionaries:
 * `HANDLERS`: the list of handlers available for usage, indexed by name. Handlers must be registered to that dictionary for the Generator to find them.
 * `CONTEXT_INITIALIZERS`: the list of context initializers on a per-handler basis. If your handler implements a `Context` subclass it should be listed there. If not, then the base `Context` is sufficient.
 
