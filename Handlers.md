@@ -23,7 +23,7 @@ handle(block: Block, context: Context) -> list[str]
 Where:
 
 * `block` is the current block to modify. They are fed to the handler one by one in order of appearance.
-* `context` is a [`Context`](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/src/handlers/context.py) object. It includes the filter object with all blocks contained and the options passed by the user through the command line. Some handlers may override this behavior by overriding `Context` with new functionality.
+* `context` is a [`Context`](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/src/handlers/context.py) object. It includes the filter object with all blocks contained and the options passed by the user through the command line. Some handlers may override this behavior by subclassing `Context` with new functionality.
 * The return type is a list of strings, which are the raw lines modified by the handler. These get appended to the output filter once you return them.
 
 Handlers are stored within the [`src/handlers` directory](https://github.com/ajoscram/PoE-Filter-Generator/tree/master/src/handlers). **Any new handlers should be added there**. The [`__init__.py`](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/src/handlers/__init__.py) file within this directory contains these dictionaries:
