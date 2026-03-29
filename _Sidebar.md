@@ -1,5 +1,5 @@
 * [Home](https://github.com/ajoscram/PoE-Filter-Generator/wiki)
-  * [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation)
+  * [Installation](./Installation.md)
   * [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage)
 * [Blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks)
 * [Rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules)
