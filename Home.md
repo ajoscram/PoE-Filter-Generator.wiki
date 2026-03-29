@@ -1,6 +1,6 @@
 ![https://imgur.com/F2AtoiA.png](https://imgur.com/F2AtoiA.png)
 
-Tala moana, exiles! Welcome to the **PoE Filter Generator** wiki. Here you'll find all information regarding this project, whether if you're a user or a project contributor.
+Tala moana, exile! Welcome to the **PoE Filter Generator** wiki. Here you'll find all information regarding this project, whether if you're a user or a project contributor.
 
 PoE Filter Generator is a command-line tool which allows you to modify or create [Path of Exile](https://www.pathofexile.com/) (or PoE, for short) item filters. You feed it a filter with some extra meta-syntax put in the filter's comments and it outputs a modified version of that filter.
 
