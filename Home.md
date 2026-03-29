@@ -13,7 +13,7 @@ PoE Filter Generator is a command-line tool which allows you to modify or create
 
 ## Installation & Usage
 
-For information on how to obtain and use this tool, visit the [Installation](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Installation) and [Usage](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Usage) articles respectively.
+For information on how to obtain and use this tool, visit the [Installation](./Installation) and [Usage](./Usage) articles respectively.
 
 ## Collaboration
 
@@ -31,7 +31,7 @@ Keeping your item filter clean and maintainable is hard work, specially if you w
 
 #### How does it work?
 
-When you run your `.filter` file through the Generator, it is broken up into [blocks](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks). Blocks begin on every `Show` or `Hide` line and end right before the next one. You can put [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) on comments, which are used by [handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers). Once a handler matches a rule, it works its magic and modifies your filter.
+When you run your `.filter` file through the Generator, it is broken up into [blocks](./Blocks). Blocks begin on every `Show` or `Hide` line and end right before the next one. You can put [rules](./Rules) on comments, which are used by [handlers](./Handlers). Once a handler matches a rule, it works its magic and modifies your filter.
 
 #### I have a cool idea for this tool, how can I let you know?
 

@@ -26,11 +26,11 @@ Show #<- this is also a block
     SetFontSize 40
 ```
 
-Then it would have **three** total blocks. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current block and starts a new one. Lines within a block may include **rules**, which are discussed in the [rules article](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules).
+Then it would have **three** total blocks. Whenever this generator is reading your file and it finds a line with `Show` or `Hide`, then it ends the current block and starts a new one. Lines within a block may include **rules**, which are discussed in the [rules article](./Rules).
 
 ## For developers
 
-Blocks are a simply a collection of lines. Lines contain the actual [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) used by [handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers) to modify the filter. All of these are automatically extracted for you when filters are loaded in, so you don't actually need to build any blocks yourself.
+Blocks are a simply a collection of lines. Lines contain the actual [rules](./Rules) used by [handlers](./Handlers) to modify the filter. All of these are automatically extracted for you when filters are loaded in, so you don't actually need to build any blocks yourself.
 
 Blocks have the following properties:
 

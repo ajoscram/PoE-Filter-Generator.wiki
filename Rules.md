@@ -4,13 +4,13 @@ Rules are the extra bits you need to put into your filter files inside comments 
 #.name [description]
 ```
 
-Where `name` is the name of the rule and `description` is anything the rule needs to give the generator some extra information. The name and description you must provide will change from rule to rule, so remember to check out the [rule handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers) article to learn more about each supported rule. You can put multiple rules in the same line separated by a `.` (period):
+Where `name` is the name of the rule and `description` is anything the rule needs to give the generator some extra information. The name and description you must provide will change from rule to rule, so remember to check out the [rule handlers](./Handlers) article to learn more about each supported rule. You can put multiple rules in the same line separated by a `.` (period):
 
 ```
 #.rule1 description1 .rule2 description2
 ```
 
-Rules are bound to the [block](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Blocks) that contains them, and they are only allowed to modify the text of the block they are bound to. For instance, take a look at this filter:
+Rules are bound to the [block](./Blocks) that contains them, and they are only allowed to modify the text of the block they are bound to. For instance, take a look at this filter:
 
 ```
 Show

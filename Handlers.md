@@ -1,4 +1,4 @@
-Handlers are the pieces of code which use the [rules](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Rules) you put in your filter to modify it. To tell the generator which handler to use, pass the handler's name and any options it needs via the command line, like this:
+Handlers are the pieces of code which use the [rules](./Rules) you put in your filter to modify it. To tell the generator which handler to use, pass the handler's name and any options it needs via the command line, like this:
 
 ```
 > pfg input.filter .handler option1 option2 optionN
@@ -8,9 +8,9 @@ Every handler does something different so it's best to look at each one of them 
 
 | Handler  | Description |
 | :--- | :--- |
-| [`.strict`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.strict) | Enforces strictness by hiding blocks. |
-| [`.econ`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.econ) | Modifies blocks to reflect real-time economy changes. |
-| [`.import`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/.import) | Allows you to import filters, blocks or lines from other filters. |
+| [`.strict`](./.strict) | Enforces strictness by hiding blocks. |
+| [`.econ`](./.econ) | Modifies blocks to reflect real-time economy changes. |
+| [`.import`](./.import) | Allows you to import filters, blocks or lines from other filters. |
 
 ## For developers
 

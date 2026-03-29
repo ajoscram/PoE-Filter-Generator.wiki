@@ -1,14 +1,14 @@
 Commands represent the different actions that can be performed by this tool. To invoke a command, use it's name prepended by a colon (`:`):
 
 ```
-> pfg :command
+> pfg -command
 ```
 
-All commands do something different, so it's best to take a look at them separately. You can find them listed in the Wiki's sidebar on the right. If you don't specify a command when using the generator, the [`:generate`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:generate) command is used implicitly.
+All commands do something different, so it's best to take a look at them separately. You can find them listed in the Wiki's sidebar on the right. If you don't specify a command when using the generator, the [`-generate`](./-generate) command is used implicitly.
 
 ## For developers
 
-Commands represent any arbitrary functionality which can be performed by a user. If you're simply interested in adding filter generation functionality take a look at [handlers](https://github.com/ajoscram/PoE-Filter-Generator/wiki/Handlers) instead, which are used by the [`:generate`](https://github.com/ajoscram/PoE-Filter-Generator/wiki/:generate) command. A command is a function with the following signature:
+Commands represent any arbitrary functionality which can be performed by a user. If you're simply interested in adding filter generation functionality take a look at [handlers](./Handlers) instead, which are used by the [`-generate`](./-generate) command. A command is a function with the following signature:
 
 ```py
 execute(args: list[str]) -> None
