@@ -34,7 +34,7 @@ Blocks are a simply a collection of lines. Lines contain the actual [rules](./Ru
 
 Blocks have the following properties:
 
-* `line_number`: Represents the line number of the first line in the section.
-* `lines`: A list containing all the lines in the section.
+* `line_number`: Represents the line number of the first line in the block.
+* `lines`: A list containing all the lines in the block.
 
 If you'd like to learn more about blocks, take a look at their [class code](https://github.com/ajoscram/PoE-Filter-Generator/blob/master/src/core/block.py).
