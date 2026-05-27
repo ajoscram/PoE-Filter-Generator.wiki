@@ -20,3 +20,4 @@
   * [.if](./.if)
   * [.alias](./.alias)
   * [.game](./.game)
+  * [.multi](./.multi)
