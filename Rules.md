@@ -44,7 +44,7 @@ ERROR: An error message
 Use -help or -h for more information.
 ```
 
-# Comment Rules
+## Comment Rules
 
 Adding a rule whose name is `#` is a **comment rule**. Rules declared after a comment rule are ignored. For instance:
 
