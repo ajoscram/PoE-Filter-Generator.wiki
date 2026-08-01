@@ -44,6 +44,16 @@ ERROR: An error message
 Use -help or -h for more information.
 ```
 
+# Comment Rules
+
+Adding a rule whose name is `#` is a **comment rule**. Rules declared after a comment rule are ignored. For instance:
+
+```
+#.rule_1 .# .rule_2
+```
+
+`rule_1` applies normally because it appears **before** the comment rule. `rule_2` on the other hand is **ignored** because it appears **after** the comment rule.
+
 ## For developers
 
 Rules are automatically extracted from lines whenever a new `Line` object is created, which is done for you by the Generator. This means you don't need to create new rules or modify existing ones, only consult them. Rules have the following properties:
